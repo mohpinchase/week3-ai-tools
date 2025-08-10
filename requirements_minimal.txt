@@ -1,0 +1,10 @@
+# Minimal requirements for testing basic functionality
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+tensorflow-cpu
+spacy
+streamlit
+plotly
